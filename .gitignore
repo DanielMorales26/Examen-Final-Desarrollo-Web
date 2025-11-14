@@ -1,0 +1,27 @@
+echo "
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+
+# Django
+*.sqlite3
+db.sqlite3
+/staticfiles/
+/media/
+
+# Entorno
+*.env
+.env
+
+# Archivos temporales
+*.log
+*.pot
+
+# IDEs
+.vscode/
+.idea/
+" > .gitignore

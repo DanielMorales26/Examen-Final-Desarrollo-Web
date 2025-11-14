@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Categorías</h2>
+<a class="btn btn-primary" href="/categorias/crear/">+ Nueva</a>
+<ul class="list-group mt-3">
+  {% for c in categorias %}<li class="list-group-item"><strong>{{ c.nombre }}</strong> - {{ c.descripcion }}</li>{% endfor %}
+</ul>
+{% endblock %}

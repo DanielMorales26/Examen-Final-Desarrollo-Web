@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Productos destacados</h1>
+<div class="row">
+{% for p in productos %}
+  <div class="col-md-3 mb-3">
+    <div class="card h-100">
+      {% if p.imagen %}<img src="{{ p.imagen.url }}" class="card-img-top">{% else %}<img src="/static/img/placeholder.png" class="card-img-top">{% endif %}
+      <div class="card-body">
+        <h5>{{ p.nombre }}</h5>
+        <p class="mb-1">Q{{ p.precio }}</p>
+        <a href="/producto/{{ p.id }}/" class="stretched-link"></a>
+      </div>
+    </div>
+  </div>
+{% endfor %}
+</div>
+{% endblock %}

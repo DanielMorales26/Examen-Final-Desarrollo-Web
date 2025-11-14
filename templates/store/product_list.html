@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+<div class="d-flex justify-content-between">
+  <h2>Productos</h2>
+  <a class="btn btn-primary" href="/productos/crear/">+ Nuevo</a>
+</div>
+
+<div class="row mt-3">
+  {% for p in productos %}
+    <div class="col-md-4">
+      <div class="card mb-3">
+
+        {% if p.imagen %}
+          <img src="{{ p.imagen.url }}" class="card-img-top" alt="{{ p.nombre }}">
+        {% else %}
+          <img src="{% static 'img/placeholder.png' %}" class="card-img-top" alt="Sin imagen">
+        {% endif %}
+
+        <div class="card-body">
+          <h5>{{ p.nombre }}</h5>
+          <p>{{ p.descripcion|truncatechars:100 }}</p>
+          <p class="mb-0">Q{{ p.precio }} - Stock: {{ p.stock }}</p>
+        </div>
+
+      </div>
+    </div>
+  {% endfor %}
+</div>
+
+{% endblock %}

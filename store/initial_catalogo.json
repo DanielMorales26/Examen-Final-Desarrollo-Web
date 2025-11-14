@@ -1,0 +1,64 @@
+[
+    {
+        "model": "store.categoria",
+        "pk": 1,
+        "fields": {
+            "nombre": "Tecnolog\u00eda"
+        }
+    },
+    {
+        "model": "store.producto",
+        "pk": 1,
+        "fields": {
+            "nombre": "Laptop Gamer",
+            "precio": 500.99,
+            "descripcion": "Laptop Gamer de alta calidad.",
+            "categoria": 1,
+            "imagen": "productos/laptop.png"
+        }
+    },
+    {
+        "model": "store.producto",
+        "pk": 2,
+        "fields": {
+            "nombre": "Mouse Inal\u00e1mbrico",
+            "precio": 501.99,
+            "descripcion": "Mouse Inal\u00e1mbrico de alta calidad.",
+            "categoria": 1,
+            "imagen": "productos/mouse.png"
+        }
+    },
+    {
+        "model": "store.producto",
+        "pk": 3,
+        "fields": {
+            "nombre": "Teclado Mec\u00e1nico",
+            "precio": 502.99,
+            "descripcion": "Teclado Mec\u00e1nico de alta calidad.",
+            "categoria": 1,
+            "imagen": "productos/teclado.png"
+        }
+    },
+    {
+        "model": "store.producto",
+        "pk": 4,
+        "fields": {
+            "nombre": "Aud\u00edfonos Bluetooth",
+            "precio": 503.99,
+            "descripcion": "Aud\u00edfonos Bluetooth de alta calidad.",
+            "categoria": 1,
+            "imagen": "productos/audifonos.png"
+        }
+    },
+    {
+        "model": "store.producto",
+        "pk": 5,
+        "fields": {
+            "nombre": "Monitor 24 pulgadas",
+            "precio": 504.99,
+            "descripcion": "Monitor 24 pulgadas de alta calidad.",
+            "categoria": 1,
+            "imagen": "productos/monitor.png"
+        }
+    }
+]
